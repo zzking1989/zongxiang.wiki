@@ -17,6 +17,7 @@ Git配置
 代码提交流程：(项目目录下执行)
 
 1 git add .
+
 2 git commit -m '****name****' (name改为自己提交的内容的名字)
 
 3 git push 
