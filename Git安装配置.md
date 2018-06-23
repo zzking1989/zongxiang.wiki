@@ -18,5 +18,6 @@ Git配置
 
 1 git add .
 2 git commit -m '****name****' (name改为自己提交的内容的名字)
+
 3 git push 
 过程中可能需要输入 GitHub账户名，密码
