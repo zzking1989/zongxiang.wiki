@@ -16,7 +16,8 @@ Git配置
 
 代码提交流程：(项目目录下执行)
 
-![](https://github.com/zzking1989/zongxiang/image/git push.png)
+![](https://github.com/zzking1989/zongxiang/image/git_push.png)
+
 1 git add .(add后面的点也要加上)
 
 2 git commit -m '****name****' (name改为自己提交的内容的名字)
