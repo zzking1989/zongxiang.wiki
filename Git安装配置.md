@@ -7,7 +7,8 @@ Git配置<br>
 2 通过Git生成SSH Key<br>
 3 添加公钥<br>
 4 配置本地信息<br>
-5 从GitHub上down工程到本地<br>
+5 从GitHub上clone工程到本地<br>
+  命令：git clone git@github.com:zzking1989/zongxiang.git<br>
 代码提交流程：(项目目录下执行)<br>
 ![](image/git_push.png)<br>
 1 git add .(add后面的点也要加上)<br>
