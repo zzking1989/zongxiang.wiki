@@ -5,6 +5,6 @@ Welcome to the zongxiang(纵享) wiki!<br>
 前端：vue.js<br>
 数据库：mysql<br>
 
-代码开发工具：IDEAL<br>
+后端代码开发工具：IDEAL<br>
 代码管理工具：Git
 
