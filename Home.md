@@ -3,5 +3,8 @@ Welcome to the zongxiang(纵享) wiki!<br>
 框架：<br>
 后端：SpringMVC, Mybatis<br>
 前端：vue.js<br>
-数据库：mysql
+数据库：mysql<br>
+
+代码开发工具：IDEAL<br>
+代码管理工具：Git
 
